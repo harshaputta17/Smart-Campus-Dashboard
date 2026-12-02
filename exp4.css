@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8;
+}
+
+header {
+    background-color: #004f19;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.welcome {
+    background-color: #d9eaf7;
+    text-align: center;
+    padding: 35px;
+    margin: 25px;
+    border-radius: 10px;
+}
+
+.welcome h1 {
+    color: #003e1a;
+    margin-bottom: 10px;
+}
+
+.heading {
+    text-align: center;
+    color: #035e0c;
+    margin: 30px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #013e1c;
+    color: white;
+    width: 250px;
+    padding: 30px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.card p {
+    margin: 15px 0;
+}
+
+button {
+    background-color: rgb(215, 174, 174);
+    color: #01460c;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.information {
+    display: flex;
+    gap: 25px;
+    padding: 30px;
+    margin: 20px;
+}
+
+.info {
+    background-color: #d9eaf7;
+    padding: 30px;
+    flex: 1;
+    border-radius: 10px;
+    color: #005412;
+}
+
+.info h2 {
+    margin-bottom: 15px;
+}
+
+footer {
+    background-color: #072901;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
